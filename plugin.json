@@ -1,0 +1,17 @@
+{
+  "name": "pro-coding-system-design-prep",
+  "displayName": "Structured Coding and System Design Interview Preparation Plan (Lộ trình ôn luyện phỏng vấn Coding và System Design có cấu trúc)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-coding-system-design-prep",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structured Coding and System Design Interview Preparation Plan | Lộ trình ôn luyện phỏng vấn Coding và System Design có cấu trúc - Xây dựng kế hoạch luyện thi Coding và System Design",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-coding-system-design-prep (Lộ trình ôn luyện phỏng vấn Coding và System Design có cấu trúc) to my current task",
+    "Validate inputs and checklist for pro-coding-system-design-prep"
+  ]
+}
